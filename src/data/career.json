@@ -1,10 +1,74 @@
 [
   {
-    "company": "Kinderlandia S.A.S",
-    "role": "Practicante de Diseño Gráfico",
+    "category": "Educación",
+    "period": "2026 - Hoy",
+    "role": "Ingeniería de Sistemas",
+    "company": "Universidad del Magdalena",
+    "description": "Formación profesional en Ingeniería de Sistemas, enfocada en el desarrollo de software y la resolución de problemas.",
+    "skills": ["Desarrollo de software", "Lógica", "Resolución de problemas"]
+  },
+  {
+    "category": "Educación",
+    "period": "2026 - Hoy",
+    "role": "Tecnólogo en Análisis y Desarrollo de Software (ADSO)",
+    "company": "SENA",
+    "description": "Formación tecnológica en análisis, diseño y desarrollo de aplicaciones de software.",
+    "skills": ["Desarrollo de software", "Análisis", "Bases de datos"]
+  },
+  {
+    "category": "Experiencia",
     "period": "Junio 2025 - Diciembre 2025",
-    "type": "Tiempo completo",
+    "role": "Practicante de Diseño Gráfico",
+    "company": "Kinderlandia S.A.S",
     "description": "Responsable de la creación de contenido audiovisual en la creación, edición y la ilustración. Colaboré con el equipo de marketing para desarrollar campañas creativas y atractivas.",
     "skills": ["Edición", "Ilustración", "Trabajo en equipo", "Creatividad"]
+  },
+  {
+    "category": "Certificación",
+    "period": "2025",
+    "role": "Agile Project Management",
+    "company": "Google",
+    "description": "Certificación en metodologías ágiles y gestión de proyectos.",
+    "skills": ["Agile", "Scrum", "Gestión de proyectos"]
+  },
+  {
+    "category": "Certificación",
+    "period": "2025",
+    "role": "Version Control",
+    "company": "Meta",
+    "description": "Certificación en control de versiones y colaboración con Git y GitHub.",
+    "skills": ["Git", "GitHub", "Control de versiones"]
+  },
+  {
+    "category": "Certificación",
+    "period": "2024",
+    "role": "Programming with JavaScript",
+    "company": "Meta",
+    "description": "Certificación en fundamentos de programación con JavaScript.",
+    "skills": ["JavaScript", "Programación"]
+  },
+  {
+    "category": "Educación",
+    "period": "2023 - 2025",
+    "role": "Técnico en Elaboración de Audiovisuales",
+    "company": "SENA",
+    "description": "Formación técnica en elaboración de contenido audiovisual.",
+    "skills": ["Audiovisual", "Edición", "Producción"]
+  },
+  {
+    "category": "Certificación",
+    "period": "2023 - 2024",
+    "role": "Especialización en Diseño UX/UI",
+    "company": "CalArts · Coursera",
+    "description": "Programa especializado virtual de cuatro cursos: Elementos visuales del diseño de interfaz de usuario, Fundamentos del diseño UX, Diseño web: estrategia y arquitectura de la información y Diseño web: de wireframes a prototipos.",
+    "skills": ["Diseño UX", "Diseño UI", "Wireframes", "Prototipos", "Arquitectura de información"]
+  },
+  {
+    "category": "Educación",
+    "period": "2023",
+    "role": "Bachiller",
+    "company": "Centro Educativo Salem",
+    "description": "Formación académica de educación media.",
+    "skills": []
   }
 ]

@@ -1,16 +1,7 @@
 [
   {
-    "title": "Todo List App",
-    "description": "Creada para recordar tareas simples de manera rápida y eficiente. Su diseño se centra en la simplicidad, evitando funcionalidades excesivas.",
-    "images": ["id1.png"],
-    "tech": ["React", "Tailwind CSS"],
-    "platforms": ["web"],
-    "link": "https://notes-list-app.vercel.app/",
-    "category": "finalizado"
-  },
-  {
     "title": "LifeSIM",
-    "description": "Simular el comportamiento de la vida humana mediante eventos y interacciones.",
+    "description": "Simulador del comportamiento de la vida humana mediante eventos e interacciones.",
     "images": ["id4.png"],
     "tech": ["React", "Tailwind CSS", "MariaDB", "Express"],
     "platforms": ["web"],
@@ -19,11 +10,29 @@
   },
   {
     "title": "StyliShoes",
-    "description": "Comprar y vender zapatos con estilo. Interfaz intuitiva, brinda informacion del negocio, lista los productos y permite operaciones de CRUD.",
+    "description": "Tienda virtual con catálogo, carrito, gestión de pedidos, panel administrativo y facturas en PDF. Backend por capas con base de datos relacional.",
     "images": ["id5.png"],
-    "tech": ["HTML", "CSS", "JavaScript", "MySQL/MariaDB"],
+    "tech": ["React", "JavaScript/TypeScript", "Vite", "Bun", "MariaDB"],
     "platforms": ["web"],
     "link": "https://github.com/daridjcm/stylishoes",
-    "category": "mejorando seguridad..." 
+    "category": "finalizado (solo funciona local)"
+  },
+  {
+    "title": "Todo List App",
+    "description": "Aplicación web para organizar tareas y categorías mediante una interfaz responsiva.",
+    "images": ["id1.png"],
+    "tech": ["React", "Tailwind CSS", "JavaScript"],
+    "platforms": ["web"],
+    "link": "https://notes-list-app.vercel.app/",
+    "category": "finalizado"
+  },
+  {
+    "title": "Tributum Landing Page",
+    "description": "Página de presentación para una propuesta de gestión tributaria.",
+    "images": ["id6.png"],
+    "tech": ["HTML5", "Tailwind CSS"],
+    "platforms": ["web"],
+    "link": "https://tributum-landing.vercel.app",
+    "category": "finalizado"
   }
 ]

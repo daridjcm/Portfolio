@@ -1,6 +1,7 @@
 ---
 interface Props {
   item: {
+    category: string;
     period: string;
     role: string;
     company: string;
@@ -20,7 +21,10 @@ const skillContainerClasses = `flex flex-wrap gap-2 ${isLeft ? 'justify-end' : '
 ---
 
 <div class={`bg-accent/5 border border-accent/10 p-4 md:p-6 rounded-2xl hover:border-accent/40 transition-all group ${alignmentClass}`}>
-  <span class={`font-mono text-xs tracking-widest uppercase text-accent/75`}>{item.period}</span>
+  <div class={`mb-2 flex flex-wrap items-center gap-2 ${isLeft ? 'justify-end' : ''}`}>
+    <span class="inline-block rounded-full border border-accent/30 bg-accent/10 px-3 py-0.5 font-mono text-[10px] uppercase tracking-widest text-accent">{item.category}</span>
+    <span class={`font-mono text-xs tracking-widest uppercase text-accent/75`}>{item.period}</span>
+  </div>
   <h3 class="text-xl font-heading font-bold text-maintext mt-1">{item.role}</h3>
   <p class="text-accent text-sm mb-4">{item.company}</p>
   <p class="text-subtext font-body text-sm leading-relaxed mb-4">{item.description}</p>
